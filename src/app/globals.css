@@ -26,6 +26,7 @@ body {
   color: #e5e7eb;
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
   min-height: 100vh;
+  overflow-x: hidden;
 }
 
 /* Custom sleek scrollbar */

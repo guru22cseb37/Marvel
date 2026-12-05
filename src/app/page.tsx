@@ -94,7 +94,7 @@ export default function HomePage() {
       </div>
 
       {/* Hero Section */}
-      <section className="relative mx-auto max-w-7xl px-4 pt-20 pb-16 sm:px-6 lg:pt-28 lg:pb-24 text-center">
+      <section className="relative mx-auto max-w-7xl px-4 pt-12 pb-12 sm:px-6 sm:pt-20 sm:pb-16 lg:pt-28 lg:pb-24 text-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

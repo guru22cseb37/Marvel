@@ -52,29 +52,29 @@ export default function IncursionsPage() {
         </div>
 
         {/* Visual Diagram */}
-        <div className="relative h-56 rounded-2xl border border-white/10 bg-black/60 overflow-hidden flex items-center justify-center">
+        <div className="relative h-48 sm:h-56 rounded-2xl border border-white/10 bg-black/60 overflow-hidden flex items-center justify-center px-2">
           <motion.div
             animate={{
-              x: step === 0 ? -110 : step === 1 ? -55 : step === 2 ? -10 : 0,
-              scale: step === 3 ? 1.3 : 1,
+              x: step === 0 ? -65 : step === 1 ? -35 : step === 2 ? -8 : 0,
+              scale: step === 3 ? 1.25 : 1,
               opacity: step === 3 ? 0.3 : 1,
             }}
             transition={{ duration: 0.8 }}
-            className="flex h-28 w-28 items-center justify-center rounded-full border-2 border-sky-400 bg-sky-500/20 text-xs font-bold text-sky-200"
+            className="flex h-20 w-20 sm:h-28 sm:w-28 items-center justify-center rounded-full border-2 border-sky-400 bg-sky-500/20 text-[10px] sm:text-xs font-bold text-sky-200 text-center p-1"
           >
-            <Globe className="h-4 w-4 mr-1" /> Universe A
+            <Globe className="h-3.5 w-3.5 sm:h-4 sm:w-4 mr-1 shrink-0" /> Universe A
           </motion.div>
 
           <motion.div
             animate={{
-              x: step === 0 ? 110 : step === 1 ? 55 : step === 2 ? 10 : 0,
-              scale: step === 3 ? 1.3 : 1,
+              x: step === 0 ? 65 : step === 1 ? 35 : step === 2 ? 8 : 0,
+              scale: step === 3 ? 1.25 : 1,
               opacity: step === 3 ? 0.3 : 1,
             }}
             transition={{ duration: 0.8 }}
-            className="flex h-28 w-28 items-center justify-center rounded-full border-2 border-red-500 bg-red-500/20 text-xs font-bold text-red-200"
+            className="flex h-20 w-20 sm:h-28 sm:w-28 items-center justify-center rounded-full border-2 border-red-500 bg-red-500/20 text-[10px] sm:text-xs font-bold text-red-200 text-center p-1"
           >
-            <Globe className="h-4 w-4 mr-1" /> Universe B
+            <Globe className="h-3.5 w-3.5 sm:h-4 sm:w-4 mr-1 shrink-0" /> Universe B
           </motion.div>
 
           {step >= 2 && (
