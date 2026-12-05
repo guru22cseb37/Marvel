@@ -1,0 +1,43 @@
+import { ConnectionNode, ConnectionEdge } from "./types";
+
+export const CONNECTION_NODES: ConnectionNode[] = [
+  { id: "doom", label: "Doctor Doom", group: "Villains", description: "Ruler of Latveria; central antagonist of Avengers: Doomsday.", universe: "MCU (TBD) / Comics 616" },
+  { id: "reed", label: "Reed Richards", group: "Fantastic Four", description: "Mister Fantastic; Doom's eternal scientific & philosophical rival.", universe: "First Steps / 838" },
+  { id: "f4", label: "Fantastic Four", group: "Fantastic Four", description: "Earth's First Family: Reed, Sue, Johnny, Ben.", universe: "First Steps Universe" },
+  { id: "tony", label: "Tony Stark", group: "Avengers", description: "Iron Man; sacrificed himself in Endgame. Shares RDJ's face with Doom.", universe: "Earth-616 (MCU)" },
+  { id: "steve", label: "Steve Rogers", group: "Avengers", description: "Original Captain America; passed his shield to Sam Wilson.", universe: "Earth-616 (MCU)" },
+  { id: "sam", label: "Sam Wilson", group: "Avengers", description: "Current Captain America, tasked with rebuilding the Avengers.", universe: "Earth-616 (MCU)" },
+  { id: "strange", label: "Doctor Strange", group: "Avengers", description: "Master of the Mystic Arts; currently fixing an incursion with Clea.", universe: "Earth-616 (MCU)" },
+  { id: "clea", label: "Clea", group: "Multiverse", description: "Sorceress from the Dark Dimension who warned Strange of an incursion.", universe: "Dark Dimension" },
+  { id: "wanda", label: "Scarlet Witch", group: "Avengers", description: "Chaos Magic wielder; destroyed all Darkholds across the multiverse.", universe: "Earth-616 (MCU)" },
+  { id: "loki", label: "Loki (God of Stories)", group: "Multiverse", description: "Holds all branching timelines together at the End of Time.", universe: "End of Time" },
+  { id: "tva", label: "The TVA", group: "Multiverse", description: "Time Variance Authority; monitors multiversal threats and Anchor Beings.", universe: "Outside of Time" },
+  { id: "kang", label: "Council of Kangs", group: "Villains", description: "Multiversal variants of Nathaniel Richards / He Who Remains.", universe: "Multiverse" },
+  { id: "wolverine", label: "Wolverine", group: "X-Men", description: "Mutant with Adamantium claws; saved Earth-10005 with Deadpool.", universe: "Earth-10005" },
+  { id: "xavier", label: "Professor X", group: "X-Men", description: "Founder of the X-Men; appeared as an Earth-838 Illuminati member.", universe: "Earth-10005 / 838" },
+  { id: "magneto", label: "Magneto", group: "X-Men", description: "Master of Magnetism; Xavier's ideological rival.", universe: "Earth-10005" },
+  { id: "deadpool", label: "Deadpool", group: "X-Men", description: "Merc with a Mouth; connected Earth-10005 to the TVA.", universe: "Earth-10005" },
+  { id: "monica", label: "Monica Rambeau", group: "Avengers", description: "Stranded in an X-Men universe with Beast and Binary.", universe: "Earth-616 -> X-Men Universe" },
+  { id: "thanos", label: "Thanos", group: "Villains", description: "The Mad Titan; his Snap led to the Time Heist that fractured the timeline.", universe: "Earth-616 (MCU)" },
+];
+
+export const CONNECTION_EDGES: ConnectionEdge[] = [
+  { source: "doom", target: "reed", relationship: "Eternal Rivals" },
+  { source: "reed", target: "f4", relationship: "Leader & Family" },
+  { source: "doom", target: "f4", relationship: "Archenemy" },
+  { source: "doom", target: "tony", relationship: "Shared Actor (RDJ)" },
+  { source: "tony", target: "steve", relationship: "Co-Leaders of Avengers" },
+  { source: "steve", target: "sam", relationship: "Passed the Shield" },
+  { source: "sam", target: "strange", relationship: "Earth-616 Protectors" },
+  { source: "strange", target: "clea", relationship: "Fixing Incursion" },
+  { source: "strange", target: "wanda", relationship: "Multiverse of Madness" },
+  { source: "wanda", target: "xavier", relationship: "Killed Earth-838 Variant" },
+  { source: "loki", target: "tva", relationship: "Sustains Multiverse Tree" },
+  { source: "loki", target: "kang", relationship: "Replaced He Who Remains" },
+  { source: "tva", target: "deadpool", relationship: "Earth-10005 Crisis" },
+  { source: "deadpool", target: "wolverine", relationship: "Partners" },
+  { source: "wolverine", target: "xavier", relationship: "Mentor & X-Men" },
+  { source: "xavier", target: "magneto", relationship: "Best Friends & Rivals" },
+  { source: "monica", target: "xavier", relationship: "Stranded in X-Men Reality" },
+  { source: "thanos", target: "tony", relationship: "Endgame Sacrifice" },
+];
