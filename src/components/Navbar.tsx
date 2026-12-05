@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Search, Menu, X, Compass } from "lucide-react";
+import { Search, Menu, X } from "lucide-react";
 import SearchModal from "./SearchModal";
 
 const NAV_LINKS = [
@@ -40,8 +40,12 @@ export default function Navbar() {
       <header className="sticky top-0 z-40 border-b border-white/10 bg-[#050507]/85 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
           <Link href="/" className="flex items-center gap-2.5 group">
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-emerald-500/40 bg-emerald-500/10 text-emerald-400 group-hover:bg-emerald-500/20 transition">
-              <Compass className="h-5 w-5" />
+            <div className="h-9 w-9 overflow-hidden rounded-lg border border-emerald-500/40 group-hover:border-emerald-400 transition shrink-0">
+              <img
+                src="/logo.jpg"
+                alt="Road to Doomsday Logo"
+                className="h-full w-full object-cover"
+              />
             </div>
             <div>
               <span className="block text-sm font-bold tracking-widest text-white uppercase">
